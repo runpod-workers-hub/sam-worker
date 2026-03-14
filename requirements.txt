@@ -1,0 +1,6 @@
+torch
+torchvision
+transformers
+pillow
+kornia
+runpod>=1.7.0

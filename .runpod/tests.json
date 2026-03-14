@@ -1,0 +1,12 @@
+{
+  "tests": [
+    {
+      "name": "Background removal - minimal test",
+      "input": {
+        "image": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8/5+hHgAHggJ/PchI7wAAAABJRU5ErkJggg=="
+      },
+      "expected_status": 200,
+      "timeout": 30
+    }
+  ]
+}
